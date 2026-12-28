@@ -1,0 +1,13 @@
+# Obsidian 本地状态与插件配置
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.trash/
+
+# 本地 AI 插件
+.copilot/
+.claudian/
+
+# 密钥
+.env
+*.key
